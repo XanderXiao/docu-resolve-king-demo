@@ -1,0 +1,62 @@
+# ── 模型配置 ─────────────────────────────────────────────
+# 模型名称、API 密钥和基础 URL 通过环境变量设置。
+# 所有可用变量参见 .env.example。
+#
+# 最小化配置（单个 API 密钥用于所有组件）：
+#   export API_KEY=sk-xxx
+#
+# 按组件配置：
+#   export LLM_MODEL=Qwen/Qwen3.5-4B
+#   export LLM_API_KEY=sk-xxx
+#   export LLM_BASE_URL=https://api.siliconflow.cn/v1
+#   （EMBEDDING_*、RERANKER_*、OCR_* 同理）
+
+# ── 检索 ───────────────────────────────────────────────────────
+retrieval:
+  vector_top_k: 10
+  bm25_top_k: 10
+  rrf_k: 60
+  relevance_threshold: 0.01
+
+# ── 自检 ──────────────────────────────────────────────────────
+self_check:
+  confidence_refuse: 0.15
+  confidence_low: 0.4
+  number_match_strict: false
+
+# ── 智能体 ───────────────────────────────────────────────────────────
+agent:
+  max_iterations: 5
+  global_timeout: 15
+  max_llm_calls: 8
+  default_path: "fast"
+  rule_only: true
+
+# ── 文档入库 ───────────────────────────────────────────────────────
+ingestion:
+  scanned_threshold: 50
+  ocr_engine: "siliconflow"
+  chunk_size: 500
+  chunk_overlap: 100
+  clause_chunk_size: 800
+
+# ── LLM 运行时 ─────────────────────────────────────────────────────
+llm:
+  temperature: 0.3
+  max_retries: 1
+  timeout: 60
+
+# ── 向量嵌入 ───────────────────────────────────────────────────────
+embedding:
+  dimension: 1024
+
+# ── 日志 ─────────────────────────────────────────────────────────
+logging:
+  level: "INFO"
+  format: "json"
+  trace_dir: "./traces"
+
+# ── 路径 ───────────────────────────────────────────────────────────
+paths:
+  index_dir: "./data/index"
+  sample_dir: "./data/samples"

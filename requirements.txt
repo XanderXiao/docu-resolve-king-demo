@@ -1,0 +1,29 @@
+# PDF Processing
+pymupdf
+pdfplumber
+
+# Vector Store
+chromadb
+
+# Keyword Search
+rank-bm25
+jieba
+
+# LLM Framework (OpenAI-compatible for SiliconFlow)
+langchain
+langchain-core
+langchain-openai
+openai
+
+# API & UI
+fastapi
+uvicorn
+gradio
+
+# Configuration & Logging
+pyyaml
+structlog
+python-dotenv
+
+# Testing
+pytest

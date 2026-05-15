@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+
+# Sensitive config
+.env
+.claude/
+.database-mcp/
+
+# Runtime data (vector index, traces, eval results)
+data/
+traces/
+results/
+
+# Demo artifacts
+demo_screenshots/
+demo_report.docx
+test_report.docx
+demo_question_scores.json
+*.docx
