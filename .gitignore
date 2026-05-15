@@ -21,6 +21,4 @@ results/
 # Demo artifacts
 demo_screenshots/
 demo_report.docx
-test_report.docx
 demo_question_scores.json
-*.docx
